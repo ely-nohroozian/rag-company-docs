@@ -1,8 +1,12 @@
 # Company documents assistant
 
-A small RAG project. You ask a question, the program finds the right text in the company documents and answers from it. It also shows which text it used.
+You know how it goes: you just want to know how many vacation days you have left for next year, and the answer is hiding somewhere in a folder full of documents nobody reads.
 
-The documents in `docs` are made up.
+This little app does the reading for you. Ask it something like "What do I do if my laptop is stolen?" and it looks through the company documents, picks the parts that fit and gives you a short answer. It also shows you the text it used, so you don't have to just believe it. And if the answer isn't in there, it should tell you that instead of guessing.
+
+That's basically what RAG (retrieval-augmented generation) means: look it up first, then answer.
+
+The company and its documents are made up, so please don't plan your real vacation with them :)
 
 ## How it works
 
@@ -22,7 +26,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The first question needs internet, because the language model (about 3 GB) is downloaded. Without a graphics card one answer can take from a few seconds to a minute.
+The first start and the first question need internet, because the two models are downloaded (about 3 GB together). After that they are on your computer. Without a graphics card one answer can take from a few seconds to a minute.
 
 `python rag.py` works too, without the web page.
 

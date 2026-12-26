@@ -52,13 +52,16 @@ def ask(question):
         {"role": "system", "content": RULES},
         {"role": "user", "content": f"Text:\n{context}\n\nQuestion: {question}"},
     ]
-    result = load_model()(messages, max_new_tokens=80, do_sample=False, return_full_text=False)
+    result = load_model()(messages, max_new_tokens=200, do_sample=False, return_full_text=False)
     return result[0]["generated_text"].strip(), found
 
 
 if __name__ == "__main__":
     while True:
-        question = input("Question (empty to stop): ").strip()
+        try:
+            question = input("Question (empty to stop): ").strip()
+        except (EOFError, KeyboardInterrupt):
+            break
         if not question:
             break
         answer, found = ask(question)
