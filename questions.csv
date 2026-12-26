@@ -1,0 +1,13 @@
+question,source,expected_answer
+How many vacation days do I get?,vacation.md,25 days per year
+Can I take unused holidays into next year?,vacation.md,"Up to five days, until the end of March"
+How often can I work from home?,remote_work.md,Up to three days per week
+Can I work from Spain for a week?,remote_work.md,"Yes, up to ten days per year with HR approval"
+What do I do if my laptop is stolen?,it_support.md,Report it within 24 hours
+How long does my password have to be?,it_support.md,At least 14 characters
+How expensive can my hotel be?,expenses.md,130 euros per night
+When do I get my travel money back?,expenses.md,With the next salary
+Who helps me when I am new?,onboarding.md,A buddy for the first three months
+When do I have to finish the security training?,onboarding.md,In the first two weeks
+Does the company pay for a gym?,none,Not in the documents
+How much does a senior developer earn?,none,Not in the documents
